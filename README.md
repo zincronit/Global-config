@@ -3,11 +3,6 @@
 A modular, symlink-driven desktop configuration for **Arch Linux** running on **Wayland** with **Hyprland**. Designed for keyboard-centric productivity, dynamic system-wide theme switching, and clean terminal aesthetics without desktop notification bloat.
 
 ---
-
-## Preview
-
-> *Add screenshots or a screen recording showcasing `change_theme.sh` and `change_wallpaper.sh` switching across themes (`gengar`, `everforest`, `gruvbox`).*
-
 ---
 
 ## Repository Structure
