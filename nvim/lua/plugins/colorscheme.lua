@@ -1,0 +1,1 @@
+/home/zincronit/global-config/themes/catppuccin-mocha/nvim-colorscheme.lua
