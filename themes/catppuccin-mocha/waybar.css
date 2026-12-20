@@ -1,0 +1,20 @@
+/* ---- Colores Base ---- */
+@define-color bar_bg rgba(30, 30, 46, 0.85);     /* base con opacidad */
+@define-color pill_bg #1e1e2e;                   /* base */
+@define-color text_color #cdd6f4;                /* text */
+@define-color shadow_color rgba(17, 17, 27, 0.4); /* crust con opacidad */
+
+/* ---- Colores Principales de tu Tema ---- */
+@define-color accent_inactive #45475a;           /* surface1 */
+@define-color accent_mid #b4befe;                /* lavender */
+@define-color accent_active #cba6f7;             /* mauve */
+
+/* ---- Estados y Alertas ---- */
+@define-color color_urgent #f38ba8;              /* red */
+@define-color color_warning #f9e2af;             /* yellow */
+@define-color color_charging #a6e3a1;            /* green */
+
+/* ---- Workspaces ---- */
+@define-color ws_inactive_text #7f849c;          /* overlay1 */
+@define-color ws_active_text #1e1e2e;            /* base para contraste */
+@define-color ws_hover_bg rgba(203, 166, 247, 0.3); /* mauve con opacidad */
