@@ -23,6 +23,7 @@ ln -sf "$THEME_PATH/kitty.conf" "$HOME/global-config/kitty/colors.conf"
 ln -sf "$THEME_PATH/rofi.rasi" "$HOME/.config/rofi/config.rasi"
 #starship
 ln -sf "$THEME_PATH/waybar.css" "$HOME/global-config/waybar/colors/colors.css"
+ln -sf "$THEME_PATH/nvim-colorscheme.lua" "$HOME/global-config/nvim/lua/plugins/colorscheme.lua"
 
 awww img -t center "$THEME_PATH/wallpaper"
 
